@@ -10,4 +10,5 @@ public class ArquiteturaspringApplication {
 		SpringApplication.run(ArquiteturaspringApplication.class, args);
 	}
 
+
 }
